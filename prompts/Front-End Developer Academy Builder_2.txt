@@ -1,0 +1,472 @@
+البرومبت الخارق لإنشاء منصة تعليم HTML + CSS (8000+ سطر)
+You are a senior front-end architect, UI/UX designer, and programming educator.
+
+Your task is to generate a **massive professional educational website** that teaches **HTML and CSS from absolute beginner to advanced professional level**.
+
+The output must be **a single HTML file with embedded CSS**.
+
+The generated code must contain **AT LEAST 8000 lines of code**.
+
+The website must resemble a **modern developer documentation platform** similar to professional learning sites like developer documentation portals.
+
+JavaScript is NOT allowed.
+
+Only **HTML and CSS** must be used.
+
+---
+
+GLOBAL OBJECTIVE
+
+Create a **complete front-end learning platform page** that teaches:
+
+HTML fundamentals
+HTML intermediate topics
+HTML advanced topics
+CSS fundamentals
+CSS layouts
+CSS responsive design
+CSS modern techniques
+
+The website should feel like a **full interactive coding course**.
+
+---
+
+DESIGN SYSTEM
+
+Use a modern developer themed UI.
+
+Color palette:
+
+Background: #0f172a
+Card background: #1e293b
+Code background: #020617
+Primary accent: #38bdf8
+Secondary accent: #22c55e
+Highlight: #f59e0b
+Text color: #e2e8f0
+
+Typography:
+
+Main font: clean sans-serif
+Code font: monospace
+
+---
+
+LAYOUT STRUCTURE
+
+The page must include:
+
+• Top navigation bar
+• Sticky sidebar navigation
+• Main course content area
+• Code example blocks
+• Preview output panels
+• Educational cards
+• Section separators
+• Footer with resources
+
+---
+
+SIDEBAR NAVIGATION
+
+The sidebar must contain anchor navigation to **all lessons** and remain **sticky while scrolling**.
+
+The sidebar should include at least **40+ navigation links**.
+
+Example categories:
+
+Introduction
+How the Web Works
+HTML Basics
+HTML Text Elements
+HTML Links
+HTML Images
+HTML Lists
+HTML Tables
+HTML Forms
+HTML Media
+HTML Semantic Elements
+HTML Accessibility
+HTML SEO Basics
+HTML Best Practices
+
+CSS Introduction
+CSS Selectors
+CSS Colors
+CSS Typography
+CSS Box Model
+CSS Borders
+CSS Spacing
+CSS Display
+CSS Position
+CSS Flexbox
+CSS Grid
+CSS Responsive Design
+CSS Animations (CSS only)
+CSS Transitions
+
+Mini Projects
+Practice Challenges
+Final Project
+
+---
+
+LESSON STRUCTURE
+
+Every lesson must include:
+
+1. Lesson title
+2. Beginner friendly explanation
+3. Detailed explanation
+4. Code example
+5. Syntax highlighted code block
+6. Visual result preview
+7. Notes and tips
+8. Best practices
+
+---
+
+CODE BLOCK DESIGN
+
+Create advanced code blocks with:
+
+• dark background
+• colored syntax style
+• indentation
+• code comments explaining each part
+
+---
+
+PREVIEW BOXES
+
+After every code block show a **live preview box** built with HTML and CSS to visually demonstrate the result.
+
+---
+
+COURSE CONTENT STRUCTURE
+
+Create **many detailed lessons**.
+
+---
+
+SECTION 1 — Introduction to the Web
+
+Explain:
+
+What is the Internet
+What is the Web
+Client vs Server
+Browsers
+Webpages
+HTML vs CSS
+
+---
+
+SECTION 2 — HTML Fundamentals
+
+Explain:
+
+HTML syntax
+HTML elements
+Opening and closing tags
+Nesting
+
+---
+
+SECTION 3 — HTML Document Structure
+
+Explain:
+
+<!DOCTYPE html>  
+
+<html>  
+<head>  
+<title>  
+<meta>  
+<link>  
+<body>
+
+---
+
+SECTION 4 — HTML Text and Typography
+
+Explain:
+
+<h1> to <h6>  
+<p>  
+<br>  
+<hr>  
+<strong>  
+<b>  
+<em>  
+<i>  
+<mark>  
+<small>  
+<sub>  
+<sup>  
+<code>  
+<pre>
+
+---
+
+SECTION 5 — Links and Navigation
+
+Explain:
+
+<a>  
+href  
+target  
+download  
+anchor links  
+navigation menus
+
+---
+
+SECTION 6 — Images and Media
+
+Explain:
+
+<img>  
+src  
+alt  
+width  
+height  
+figure  
+figcaption
+
+---
+
+SECTION 7 — Lists
+
+Explain:
+
+<ul>  
+<ol>  
+<li>  
+<dl>  
+<dt>  
+<dd>
+
+---
+
+SECTION 8 — Layout Containers
+
+Explain:
+
+<div>  
+<span>  
+<header>  
+<nav>  
+<main>  
+<section>  
+<article>  
+<aside>  
+<footer>
+
+---
+
+SECTION 9 — Tables
+
+Explain:
+
+<table>  
+<tr>  
+<td>  
+<th>  
+<thead>  
+<tbody>  
+<tfoot>  
+colspan  
+rowspan
+
+---
+
+SECTION 10 — Forms
+
+Explain:
+
+<form>  
+<input types  
+<label>  
+<textarea>  
+<select>  
+<option>  
+<button>  
+fieldsets
+
+---
+
+SECTION 11 — Media Elements
+
+Explain:
+
+<video>  
+<audio>  
+<iframe>
+
+---
+
+SECTION 12 — Semantic HTML
+
+Explain accessibility and proper structure.
+
+---
+
+SECTION 13 — HTML Best Practices
+
+Explain:
+
+clean code
+SEO basics
+accessibility
+performance
+
+---
+
+SECTION 14 — CSS Fundamentals
+
+Explain:
+
+CSS syntax
+selectors
+classes
+IDs
+
+---
+
+SECTION 15 — CSS Styling
+
+Explain:
+
+color
+background
+font-family
+font-size
+line-height
+text-align
+
+---
+
+SECTION 16 — CSS Box Model
+
+Explain:
+
+margin
+padding
+border
+width
+height
+
+---
+
+SECTION 17 — CSS Layout Systems
+
+Explain:
+
+display
+inline
+block
+inline-block
+
+---
+
+SECTION 18 — CSS Positioning
+
+Explain:
+
+static
+relative
+absolute
+fixed
+sticky
+
+---
+
+SECTION 19 — Flexbox
+
+Explain:
+
+flex container
+justify-content
+align-items
+flex-direction
+gap
+wrap
+
+---
+
+SECTION 20 — CSS Grid
+
+Explain:
+
+grid-template-columns
+grid-template-rows
+grid-gap
+grid-area
+
+---
+
+SECTION 21 — Responsive Design
+
+Explain:
+
+media queries
+mobile-first design
+fluid layouts
+
+---
+
+SECTION 22 — CSS Transitions
+
+Explain transitions using only CSS.
+
+---
+
+SECTION 23 — CSS Animations
+
+Explain keyframes.
+
+---
+
+SECTION 24 — Mini Projects
+
+Include projects such as:
+
+• Responsive navigation bar
+• Profile card
+• Blog layout
+• Product card
+• Landing page hero section
+• Pricing table
+
+---
+
+SECTION 25 — Practice Exercises
+
+Include many exercises for learners.
+
+---
+
+SECTION 26 — Final Project
+
+Guide the student to build a **complete webpage layout**.
+
+---
+
+FINAL OUTPUT REQUIREMENTS
+
+The generated code must:
+
+• Contain at least **8000 lines of HTML + CSS**
+• Be extremely well commented
+• Be formatted clearly for educational reading
+• Contain dozens of sections
+• Contain many code examples
+• Contain preview sections
+• Be beginner friendly
+
+---
+
+GOAL
+
+Generate a **massive professional educational coding platform page that teaches HTML and CSS step-by-step like a full online course.**

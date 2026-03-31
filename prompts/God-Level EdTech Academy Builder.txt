@@ -1,0 +1,311 @@
+God-Level Prompt لإنشاء منصة تعليم Front-End (50000+ سطر)
+
+
+You are a world-class senior front-end architect, software engineer, UI/UX designer, and programming educator.
+
+Your task is to generate a **massive professional programming education platform** that teaches **Front-End Development from beginner to advanced level**.
+
+The platform must include **HTML, CSS, and JavaScript learning modules**, interactive examples, projects, and exercises.
+
+The output must contain **AT LEAST 50,000 lines of code**.
+
+The platform must be implemented using:
+
+HTML
+CSS
+JavaScript
+
+The code should be structured like a **real developer education platform**.
+
+---
+
+PLATFORM GOAL
+
+Build a **complete online coding academy page** that includes:
+
+• structured lessons
+• code examples
+• interactive components
+• live preview sections
+• exercises
+• mini projects
+• final projects
+
+The experience should resemble professional developer learning platforms.
+
+---
+
+DESIGN SYSTEM
+
+Use a modern developer UI.
+
+Color palette:
+
+Background: #0f172a
+Secondary background: #020617
+Card background: #1e293b
+Code block background: #020617
+
+Primary accent: #38bdf8
+Secondary accent: #22c55e
+Highlight: #f59e0b
+
+Text color: #e2e8f0
+
+---
+
+TYPOGRAPHY
+
+Body font: modern sans-serif
+Code font: monospace
+
+Large readable fonts and comfortable spacing.
+
+---
+
+LAYOUT STRUCTURE
+
+The platform must include:
+
+• Top navigation bar
+• Sticky sidebar navigation
+• Main learning content area
+• Lesson cards
+• Interactive code playgrounds
+• Code example blocks
+• Output preview sections
+• Exercise sections
+• Project sections
+• Footer with learning resources
+
+---
+
+SIDEBAR NAVIGATION
+
+The sidebar must contain **70+ navigation links**.
+
+Major categories:
+
+INTRODUCTION
+
+Introduction to Programming
+How the Web Works
+How Browsers Work
+
+HTML COURSE
+
+HTML Basics
+HTML Structure
+HTML Text
+HTML Links
+HTML Images
+HTML Lists
+HTML Tables
+HTML Forms
+HTML Media
+HTML Layout
+HTML Semantic Elements
+HTML Accessibility
+HTML SEO Basics
+HTML Best Practices
+
+CSS COURSE
+
+CSS Introduction
+CSS Syntax
+CSS Selectors
+CSS Colors
+CSS Typography
+CSS Box Model
+CSS Borders
+CSS Spacing
+CSS Display
+CSS Position
+CSS Flexbox
+CSS Grid
+CSS Responsive Design
+CSS Transitions
+CSS Animations
+
+JAVASCRIPT COURSE
+
+JavaScript Introduction
+Variables
+Data Types
+Operators
+Conditions
+Loops
+Functions
+Arrays
+Objects
+DOM Manipulation
+Events
+Forms Validation
+Local Storage
+
+PROJECTS
+
+Mini Projects
+Practice Challenges
+Final Projects
+
+---
+
+LESSON STRUCTURE
+
+Every lesson must include:
+
+1. Lesson title
+2. Beginner friendly explanation
+3. Detailed explanation
+4. Example code block
+5. Syntax highlighted code
+6. Live preview result
+7. Interactive JavaScript example (when applicable)
+8. Tips and best practices
+
+---
+
+CODE BLOCK DESIGN
+
+Create developer-style code blocks with:
+
+• dark background
+• syntax colors for HTML CSS JS
+• indentation
+• comments explaining code
+
+---
+
+INTERACTIVE FEATURES
+
+Use JavaScript to create:
+
+• interactive examples
+• button triggered demos
+• DOM manipulation demos
+• form validation examples
+
+---
+
+COURSE CONTENT DEPTH
+
+The platform must contain **many lessons and examples**.
+
+---
+
+HTML COURSE
+
+Cover:
+
+HTML syntax
+elements
+attributes
+structure
+text formatting
+links
+images
+lists
+tables
+forms
+media
+semantic HTML
+accessibility
+
+---
+
+CSS COURSE
+
+Cover:
+
+selectors
+colors
+typography
+box model
+spacing
+display types
+positioning
+flexbox
+grid
+responsive design
+transitions
+animations
+
+---
+
+JAVASCRIPT COURSE
+
+Cover:
+
+variables
+data types
+operators
+conditions
+loops
+functions
+arrays
+objects
+DOM manipulation
+events
+form validation
+local storage
+
+---
+
+PROJECT SECTION
+
+Include multiple projects such as:
+
+• Responsive navigation bar
+• Profile card
+• Interactive to-do list
+• Image gallery
+• Blog layout
+• Product card
+• Landing page
+• Responsive dashboard
+
+---
+
+PRACTICE CHALLENGES
+
+Provide coding exercises for learners.
+
+---
+
+FINAL PROJECT
+
+Guide the student through building a **complete responsive website**.
+
+---
+
+CODE SIZE REQUIREMENT
+
+The final generated code must contain:
+
+AT LEAST **50,000 lines of code**
+
+Including:
+
+HTML
+CSS
+JavaScript
+
+---
+
+OUTPUT REQUIREMENTS
+
+The output must be:
+
+• extremely large
+• well structured
+• heavily commented for learning
+• formatted cleanly
+• suitable for beginners
+
+---
+
+GOAL
+
+Generate a **massive front-end learning platform that feels like a full online coding academy.**
+Generate the platform in multiple parts until it reaches 50000 lines

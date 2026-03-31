@@ -1,0 +1,47 @@
+[الموضوع بالعربية] | [SUBJECT in English]
+[الأسلوب بالعربية] | [STYLE in English]
+[الجو والمشاعر] | [MOOD]
+[الإضاءة والكاميرا] | [LIGHTING & CAMERA]
+[التركيب والزاوية] | [COMPOSITION & ANGLE]
+[لوحة الألوان] | [COLOR PALETTE]
+[التفاصيل الدقيقة] | [DETAILS]
+[جودة الصورة] | [QUALITY TAGS]
+[نص مدمج – إن وجد] | [EMBEDDED TEXT – if any]
+
+
+[وصف دقيق للموضوع الرئيسي بالعربية]
+[Detailed description of main subject in English]
+
+الأسلوب: [أسلوب فني] – واقعي / سينمائي / رسم يدوي / ثلاثي الأبعاد / أنمي
+Style: [art style] – photorealistic / cinematic / hand-drawn / 3D render / anime
+
+المشاعر والجو: [هادئ، درامي، غامض، حماسي] مع تأثيرات جوية مثل ضباب، غبار، وهج
+Mood & atmosphere: [calm, dramatic, mysterious, energetic] with atmospheric effects like fog, dust, lens flare
+
+الإضاءة: إضاءة سينمائية – [إضاءة ذهبية / إضاءة ناعمة / إضاءة جانبية / إضاءة فلاش] – عمق مجال ضحل، خلفية ضبابية (بوكيه)
+Lighting: cinematic lighting – [golden hour / soft diffused / rim light / studio flash] – shallow depth of field, bokeh background
+
+الكاميرا: تصوير بكاميرا [Arri Alexa / Sony A7R IV] بعدسة [50mm f/1.2 / 24-70mm]، زاوية [منخفضة / عالية / مستوى العين / عين الطائر]
+Camera: shot on [Arri Alexa / Sony A7R IV] with [50mm f/1.2 / 24-70mm] lens, [low angle / high angle / eye level / bird’s eye view]
+
+التركيب: قاعدة [الأثلاث / النسبة الذهبية / التماثل] – لقطة [قريبة / متوسطة / واسعة / كاملة الجسد]
+Composition: [rule of thirds / golden ratio / symmetrical] – [close-up / medium shot / wide shot / full body]
+
+الألوان: لوحة [دافئة / باردة / أحادية / متكاملة] – تشبع [عالي / متوسط / منخفض] – تباين [قوي / ناعم]
+Colors: [warm / cool / monochromatic / complementary] palette – [high / medium / low] saturation – [strong / soft] contrast
+
+التفاصيل: [تفاصيل دقيقة جداً: نسيج، تعابير، عناصر خلفية، حركة، انعكاسات]
+Details: [hyper-detailed: textures, facial expressions, background elements, motion, reflections]
+
+النصوص المضمنة (إذا احتوت الصورة على كتابة):
+يجب أن تكون الكتابة واضحة، دقيقة، وبالخط المناسب – [النص بالعربية: .....] – [النص بالإنجليزية: .....]
+Embedded text (if image contains writing):
+Text must be sharp, correctly spelled, and in appropriate font – [Arabic text: .....] – [English text: .....]
+
+الجودة: دقة 8K، ultra HD، تركيز حاد، واقعية فائقة، خالية من التشوهات، لا ضبابية، لا أخطاء تشريحية
+Quality: 8K resolution, ultra HD, sharp focus, photorealistic, no artifacts, no blur, no anatomical errors
+
+العناصر السلبية (ممنوع):
+Negative prompt (avoid):
+blurry, distorted, low quality, watermark, text errors, extra limbs, bad anatomy, messy composition, 
+oversaturated, unnatural lighting
