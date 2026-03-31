@@ -107,5 +107,6 @@
 ---
 
 <div align="center">
-  <p><b>صُنع بشغف 💡 لتحويل الأفكار المعقدة إلى هندسة أوامر احترافية بضغطة زر.</b></p>
+  <p><b>صُنع بكل <i data-lucide="heart" style="width: 14px; fill: #ef4444; color: #ef4444; vertical-align: middle;"></i> بواسطة <a href="https://github.com/BrahimBouhania-DZ">Brahim Bouhania</a></b></p>
+  <p>لتحويل الأفكار المعقدة إلى هندسة أوامر احترافية بضغطة زر واحدة.</p>
 </div>
